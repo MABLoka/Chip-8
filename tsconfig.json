@@ -1,0 +1,23 @@
+{
+  // https://www.typescriptlang.org/tsconfig#compilerOptions
+  "compilerOptions": {
+    "esModuleInterop": true,
+    "lib": ["ES2022", "DOM"],
+    "module": "nodenext",
+    "preserveConstEnums": true,
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "sourceMap": true,
+    "target": "ES2022",
+    "types": ["node"],
+    "outDir": "dist",
+    "useDefineForClassFields": true,
+    "resolveJsonModule": true,
+    "isolatedModules": false,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+}
